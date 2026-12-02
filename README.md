@@ -1,3 +1,7 @@
+# Archived
+
+Reasons here: https://github.com/vyneer/orvods-go/issues/41
+
 # orvods-go
 
 ![Screenshot of the main page](screenshots/orvods.png)
